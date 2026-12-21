@@ -3,7 +3,7 @@ import { io } from 'socket.io-client';
 
 const W = 1600;
 const H = 1000;
-const PALETTE = ['#e4e4e7', '#9db4a8', '#a8b4c4', '#c4b49d', '#b49da8', '#c49d9d', '#8e8e97', '#5f7268'];
+const PALETTE = ['#e4e4e7', '#b3a6d9', '#a8b4c4', '#c4b49d', '#b49da8', '#c49d9d', '#8e8e97', '#5f7268'];
 const STICKY_COLORS = ['#2a2f2b', '#2b2e35', '#332f28', '#31282e'];
 const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36);
 const makeCode = () => Array.from({ length: 6 }, () =>
