@@ -1,5 +1,7 @@
 # CollabBoard — Real-time Collaborative Whiteboard
 
+**▶ Live Demo: [https://collabboard-1o0e.onrender.com](https://collabboard-1o0e.onrender.com)**
+
 A Figma/Miro-style shared whiteboard. Create a room, share the 6-character
 code, and draw together in real time — no sign-up needed.
 
